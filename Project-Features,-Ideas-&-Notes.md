@@ -1,4 +1,4 @@
-# Features, Ideas & Notes
+# Shop Features, Ideas & Notes
 
 - Products List View
 - Products Detail View
