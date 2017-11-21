@@ -45,13 +45,20 @@
 - Summary of the cart
 - Add voucher?
 - Payment methods
-- Choose address? (add. feature)
+- Choose address? (add. feature) Order / Delivery Address(es)
 
-## Admin
+## Shop Admin
 - Administrate Products, Groups and Articles
 - Edit User Accounts
 - Show latest Orders
 - Edit Orders (states: new, in progress, payment error, done)
+- Delete Orders
+
+## User Account Admin
+- Orders
+- Order Detail Page
+- Edit Profile Details
+- Logout
 
 ## Favorites / Wishlist
 - Add Products to Favorites
