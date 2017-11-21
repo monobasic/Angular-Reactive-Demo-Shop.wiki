@@ -1,30 +1,64 @@
 # Shop Features, Ideas & Notes
 
-## Products
-
-- Products List View
-- Products Detail View
-- ProductGroup { title }
+## Product Service
 - Product {productNo, active, title, summary, description, price, priceNormal, images, sale?, availability? }
+- ProductGroup { title }
 - ProductDetails? (Key, value list)
 - Article? (For different product Options like, sizes, colours etc.)
 - Handle Product Stock?
 
+## Products List View
+- Filtering (By attribute)
+- Sorting (Price asc/desc, Name asc/desc, Date asc/desc)
+
+## Product Detail View
+- Show all product details
+- Amount selector
+- Add to cart button
+
 ## Authentication
+- Decide about authentication, OAUTH?
 
 ## Account Creation
+- Create new Account
+- Email, Password
+- Address
+- Payment methods?
 
 ## Login
+- Email/Password
+- Forgot Password Functionality
+- Create Account Link
 
 ## Cart
+- Show products with subtotals = amount * price
+- Show totals with and without MwSt.
+- Clear cart function
+- Go to checkout button
 
 ## Checkout
+- Needs login, or order as a guest?
+- Summary of the cart
+- Add voucher?
+- Payment methods
+- Choose address? (add. feature)
 
 ## Admin
+- Administrate Products, Groups and Articles
+- Edit User Accounts
+- Show latest Orders
+- Edit Orders (states: new, in progress, payment error, done)
 
 ## Favorites / Wishlist
+- Add Products to Favorites
+- Layout more or less the same as cart
+- Move all favorited products to cart
+- Move a product to cart
+- Remove Item from list
 
 ## Featured Product on Startpage
+- Section for featured Items
+- Section for new Items
 
 
 
