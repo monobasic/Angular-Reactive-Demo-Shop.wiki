@@ -10,9 +10,15 @@
 - Article? (For different product Options like, sizes, colours etc.)
 - Handle Product Stock?
 
+## Authentication
+
+## Account Creation
+
+## Login
+
 ## Cart
 
-## Authentication
+## Checkout
 
 ## Admin
 
