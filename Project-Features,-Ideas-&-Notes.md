@@ -33,6 +33,7 @@
 ## Cart
 - Show products with subtotals = amount * price
 - Show totals with and without MwSt.
+- Remove item from cart
 - Clear cart function
 - Go to checkout button
 
