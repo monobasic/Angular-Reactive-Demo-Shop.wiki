@@ -16,6 +16,9 @@
 - Amount selector
 - Add to cart button
 
+## Search
+- Full Text Search with Typeahead, Results shown as products, grouped by Groups, click goes to Product Detail
+
 ## Authentication
 - Decide about authentication, OAUTH?
 
