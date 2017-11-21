@@ -1,6 +1,4 @@
-Welcome to the CAS-FEE-PROJEKT-2 wiki!
-
-Features, Ideas & Notes
+# Features, Ideas & Notes
 
 - Products List View
 - Products Detail View
