@@ -1,5 +1,7 @@
 # Shop Features, Ideas & Notes
 
+## Products
+
 - Products List View
 - Products Detail View
 - ProductGroup { title }
@@ -7,6 +9,18 @@
 - ProductDetails? (Key, value list)
 - Article? (For different product Options like, sizes, colours etc.)
 - Handle Product Stock?
+
+## Cart
+
+## Authentication
+
+## Admin
+
+## Favorites / Wishlist
+
+## Featured Product on Startpage
+
+
 
 
 
