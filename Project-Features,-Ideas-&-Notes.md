@@ -6,6 +6,7 @@
 - ProductDetails? (Key, value list)
 - Article? (For different product Options like, sizes, colours etc.)
 - Handle Product Stock?
+- Shopify offers some nice dummy data CSVs: https://github.com/shopifypartners/shopify-product-csvs-and-images/tree/master/csv-files
 
 ## Products List View
 - Filtering (By attribute)
