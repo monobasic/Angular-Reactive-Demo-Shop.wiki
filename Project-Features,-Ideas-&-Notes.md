@@ -4,6 +4,7 @@
 - Express/Node.js
 - Template for API-Documentation:
 https://docs.google.com/spreadsheets/d/1C4RKOPynq8UO5x-s2YrunLIh1KALguQ2-6gwJC0wKps/edit#gid=0
+- Use Angular In-memory Web API during development
 
 ## Product Service
 - Product {productNo, active, title, summary, description, price, priceNormal, images, sale?, availability? }
