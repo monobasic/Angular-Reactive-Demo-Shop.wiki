@@ -78,6 +78,10 @@ https://docs.google.com/spreadsheets/d/1C4RKOPynq8UO5x-s2YrunLIh1KALguQ2-6gwJC0w
 - Section for featured Items
 - Section for new Items
 
+## Design
+- http://bridge49.qodeinteractive.com/
+- https://dinesen.com/shop/
+
 
 
 
