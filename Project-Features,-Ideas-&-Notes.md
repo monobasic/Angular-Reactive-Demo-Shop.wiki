@@ -85,6 +85,9 @@ https://docs.google.com/spreadsheets/d/1C4RKOPynq8UO5x-s2YrunLIh1KALguQ2-6gwJC0w
 ## Third party libs from theme
 - http://foxandxss.github.io/angular-toastr/
 
+## Misc
+- https://www.wintellect.com/yes-used-jquery-angular2-application/
+
 
 
 
